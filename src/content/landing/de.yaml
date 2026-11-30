@@ -1,2 +1,16 @@
 title: Cobot — Software für Coworking-Management
-demo: Demo-Inhalt für die Haupt-Landingpage.
+memberApp:
+  heading: Mobile App für Mitglieder
+  text: Eine native mobile App, mit der Mitglieder schnell und einfach in deinem Space buchen können. Sie ist mit deinem Cobot-Tarif komplett kostenlos.
+  items:
+    - Workspace-Buchungen direkt über das Handy vornehmen und verwalten.
+    - Den eigenen Mitgliedschaftstarif prüfen, inklusive verfügbarem Buchungsguthaben.
+    - Mit Multi-Location-Zugang einfach zwischen Standorten oder vernetzten Spaces wechseln.
+  stores:
+    - label: Jetzt bei Google Play
+      href: "https://play.google.com/store/apps/details?id=me.cobot.app"
+      image: { src: /assets/img/badge-google-play.png, alt: "", width: 135, height: 40 }
+    - label: Laden im App Store
+      href: "https://apps.apple.com/app/cobot-members/id6748643031"
+      image: { src: /assets/img/badge-app-store.png, alt: "", width: 120, height: 40 }
+  image: { src: /assets/img/phone_member_app_room_list_ui.webp, alt: "", width: 388, height: 483 }

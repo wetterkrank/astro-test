@@ -1,2 +1,16 @@
 title: Cobot — Software de gestión de coworking
-demo: Contenido de demostración para la página principal.
+memberApp:
+  heading: App Móvil para Miembros
+  text: Una aplicación móvil nativa que permite a los miembros reservar espacios de trabajo de forma rápida y sencilla. Está incluida de forma gratuita con tu plan Cobot.
+  items:
+    - Hacer y gestionar reservas de espacios desde su móvil.
+    - Revisar su plan de membresía, incluidos los créditos de reserva disponibles.
+    - Cambiar entre ubicaciones o espacios en red con acceso multi-sede.
+  stores:
+    - label: Disponible en Google Play
+      href: "https://play.google.com/store/apps/details?id=me.cobot.app"
+      image: { src: /assets/img/badge-google-play.png, alt: "", width: 135, height: 40 }
+    - label: Descárgalo en el App Store
+      href: "https://apps.apple.com/app/cobot-members/id6748643031"
+      image: { src: /assets/img/badge-app-store.png, alt: "", width: 120, height: 40 }
+  image: { src: /assets/img/phone_member_app_room_list_ui.webp, alt: "", width: 388, height: 483 }

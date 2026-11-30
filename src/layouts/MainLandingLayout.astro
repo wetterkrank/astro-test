@@ -8,9 +8,11 @@ interface Props {
   description?: string;
   locale: Locale;
   alternates?: Alternates;
+  /** Stylesheets for the page's sections, from /public/css. */
+  styles?: string[];
 }
 
-const { title, description, locale, alternates } = Astro.props;
+const { title, description, locale, alternates, styles = [] } = Astro.props;
 ---
 
 <BaseLayout
@@ -18,9 +20,9 @@ const { title, description, locale, alternates } = Astro.props;
   description={description}
   locale={locale}
   alternates={alternates}
-  styles={['utility/tachyons.css']}
+  styles={['utility/tachyons.css', ...styles]}
 >
-  <main class="page-main flex items-center justify-center" id="main-content" tabindex="-1">
+  <main class="page-main" id="main-content" tabindex="-1">
     <slot />
   </main>
 </BaseLayout>
