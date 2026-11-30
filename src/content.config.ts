@@ -166,7 +166,13 @@ const landing = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string().optional(),
-    demo: z.string(),
+    memberApp: z.object({
+      heading: z.string(),
+      text: z.string(),
+      items: z.array(z.string()),
+      stores: z.array(link.extend({ image })),
+      image,
+    }),
   }),
 });
 

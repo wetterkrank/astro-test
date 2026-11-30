@@ -1,5 +1,6 @@
 ---
 import MainLandingLayout from '../../layouts/MainLandingLayout.astro';
+import MemberAppRow from '../../components/MemberAppRow.astro';
 import { getLocalized } from '../../i18n/content';
 import { defaultLocale, localeCodes, type Locale } from '../../i18n/locales';
 
@@ -15,8 +16,17 @@ const { locale } = Astro.props as { locale: Locale };
 const { data: page } = await getLocalized('landing', locale);
 ---
 
-<MainLandingLayout title={page.title} description={page.description} locale={locale}>
-  <div class="container page-main__preview tc">
-    <p>{page.demo}</p>
-  </div>
+<MainLandingLayout
+  title={page.title}
+  description={page.description}
+  locale={locale}
+  styles={[
+    'blocks/type.css',
+    'blocks/list-icon.css',
+    'blocks/badge.css',
+    'blocks/feature-row.css',
+    'utility/bg-color.css',
+  ]}
+>
+  <MemberAppRow id="feature-member-app" {...page.memberApp} />
 </MainLandingLayout>

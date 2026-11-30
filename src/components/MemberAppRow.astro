@@ -1,0 +1,41 @@
+---
+/*
+ * Member Mobile App — `.feature-row.feature-row--app` + `.store-badges`,
+ * ported from www_templates styleguide/sections.html#member-mobile-app.
+ * Needs blocks/type.css, list-icon.css, badge.css, feature-row.css and utility/bg-color.css.
+ */
+interface Props {
+  id: string;
+  heading: string;
+  text: string;
+  items: string[];
+  stores: { label: string; href: string; image: { src: string; width: number; height: number } }[];
+  image: { src: string; alt: string; width: number; height: number };
+}
+
+const { id, heading, text, items, stores, image } = Astro.props;
+---
+
+<section class="feature-row feature-row--app bg--gray-4" aria-labelledby={id}>
+  <div class="container">
+    <div class="grid">
+      <div class="col-12 col-6-md feature-row__copy">
+        <h2 id={id}>{heading}</h2>
+        <p class="bodycopy--default">{text}</p>
+        <ul class="list-icon list--icon-check-circle bodycopy--small">
+          {items.map((item) => <li>{item}</li>)}
+        </ul>
+        <div class="store-badges">
+          {stores.map((store) => (
+            <a class="store-badge" href={store.href} aria-label={store.label}>
+              <img src={store.image.src} alt="" width={store.image.width} height={store.image.height} />
+            </a>
+          ))}
+        </div>
+      </div>
+      <div class="col-12 col-5-md start-8-md">
+        <img class="feature-row__media" src={image.src} alt={image.alt} width={image.width} height={image.height} />
+      </div>
+    </div>
+  </div>
+</section>
